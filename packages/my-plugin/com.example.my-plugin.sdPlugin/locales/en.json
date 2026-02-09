@@ -1,0 +1,11 @@
+{
+  "Name": "My Plugin",
+  "Description": "A Stream Deck plugin starter template.",
+  "Category": "My Plugin",
+  "Actions": {
+    "com.example.my-plugin.counter": {
+      "Name": "Counter",
+      "Tooltip": "A simple counter that increments on each press."
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.example.my-plugin",
+  "Name": "My Plugin",
+  "Version": "1.0.0.0",
+  "Author": "Your Name",
+  "Description": "A Stream Deck plugin starter template.",
+  "Icon": "imgs/plugin-icon",
+  "Category": "My Plugin",
+  "CategoryIcon": "imgs/category-icon",
+  "CodePath": "bin/plugin.cjs",
+  "SDKVersion": 3,
+  "Software": {
+    "MinimumVersion": "6.9"
+  },
+  "SupportURL": "https://github.com/your-org/streamdeck-plugin-starter/issues",
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "13"
+    },
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Nodejs": {
+    "Version": "20",
+    "Debug": "enabled"
+  },
+  "Actions": [
+    {
+      "UUID": "com.example.my-plugin.counter",
+      "Name": "Counter",
+      "Icon": "imgs/action-icon",
+      "Tooltip": "A simple counter that increments on each press.",
+      "PropertyInspectorPath": "ui/index.html",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "imgs/action-icon",
+          "TitleAlignment": "bottom"
+        }
+      ]
+    }
+  ]
+}

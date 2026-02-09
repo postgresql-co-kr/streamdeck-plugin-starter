@@ -1,0 +1,43 @@
+{
+  "name": "streamdeck-plugin-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stream Deck Plugin Starter - pnpm monorepo template",
+  "keywords": [
+    "streamdeck",
+    "plugin",
+    "template",
+    "starter"
+  ],
+  "homepage": "https://github.com/your-org/streamdeck-plugin-starter#readme",
+  "bugs": {
+    "url": "https://github.com/your-org/streamdeck-plugin-starter/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-org/streamdeck-plugin-starter.git"
+  },
+  "license": "MIT",
+  "author": "Your Name",
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r --filter @my-org/my-plugin build",
+    "release": "pnpm -C packages/my-plugin release",
+    "validate": "pnpm -C packages/my-plugin validate",
+    "verify": "pnpm -C packages/my-plugin verify",
+    "watch": "pnpm -C packages/my-plugin watch"
+  },
+  "devDependencies": {
+    "@elgato/cli": "^1.7.0",
+    "@rollup/plugin-commonjs": "^29.0.0",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-swc": "^0.4.0",
+    "@types/node": "^25.1.0",
+    "rollup": "^4.57.1",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20.1.0"
+  }
+}

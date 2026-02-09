@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "./com.example.my-plugin.sdPlugin/bin",
+    "rootDir": "./src"
+  },
+  "include": ["src/**/*"]
+}

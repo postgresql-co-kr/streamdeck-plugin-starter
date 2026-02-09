@@ -1,0 +1,22 @@
+{
+  "name": "@my-org/my-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "My Stream Deck Plugin",
+  "license": "MIT",
+  "author": "Your Name",
+  "type": "module",
+  "main": "com.example.my-plugin.sdPlugin/bin/plugin.cjs",
+  "scripts": {
+    "build": "rollup -c",
+    "link": "pnpm exec streamdeck link com.example.my-plugin.sdPlugin",
+    "release": "pnpm run build && pnpm exec streamdeck pack com.example.my-plugin.sdPlugin --force",
+    "validate": "pnpm exec streamdeck validate com.example.my-plugin.sdPlugin",
+    "verify": "pnpm exec streamdeck dev && pnpm run build && (pnpm exec streamdeck unlink com.example.my-plugin || echo \"unlink skipped\") && pnpm run link && pnpm exec streamdeck restart com.example.my-plugin",
+    "watch": "rollup -c -w --watch.onEnd=\"pnpm exec streamdeck restart com.example.my-plugin\""
+  },
+  "dependencies": {
+    "@my-org/shared": "workspace:*"
+  },
+  "devDependencies": {}
+}
