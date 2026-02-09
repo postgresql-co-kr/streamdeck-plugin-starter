@@ -16,6 +16,7 @@
     "watch": "rollup -c -w --watch.onEnd=\"pnpm exec streamdeck restart com.example.my-plugin\""
   },
   "dependencies": {
+    "@elgato/streamdeck": "^2.0.1",
     "@my-org/shared": "workspace:*"
   },
   "devDependencies": {}

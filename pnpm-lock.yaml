@@ -35,6 +35,9 @@ importers:
 
   packages/my-plugin:
     dependencies:
+      '@elgato/streamdeck':
+        specifier: ^2.0.1
+        version: 2.0.1
       '@my-org/shared':
         specifier: workspace:*
         version: link:../shared

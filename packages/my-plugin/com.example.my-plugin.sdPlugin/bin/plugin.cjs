@@ -2,6 +2,10 @@
 
 var streamDeck = require('@elgato/streamdeck');
 
+function _interopDefault (e) { return e && e.__esModule ? e : { default: e }; }
+
+var streamDeck__default = /*#__PURE__*/_interopDefault(streamDeck);
+
 function _ts_decorate(decorators, target, key, desc) {
     var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
     if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -35,8 +39,8 @@ Counter = _ts_decorate([
 ], Counter);
 
 // Set the log level
-streamDeck.logger.setLevel(streamDeck.LogLevel.DEBUG);
+streamDeck__default.default.logger.setLevel(streamDeck.LogLevel.DEBUG);
 // Register the action(s)
-streamDeck.actions.registerAction(new Counter());
+streamDeck__default.default.actions.registerAction(new Counter());
 // Connect to Stream Deck
-streamDeck.connect();
+streamDeck__default.default.connect();

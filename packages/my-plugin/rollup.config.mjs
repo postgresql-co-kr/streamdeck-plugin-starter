@@ -9,6 +9,7 @@ export default {
     file: "com.example.my-plugin.sdPlugin/bin/plugin.cjs",
     format: "cjs",
     sourcemap: false,
+    interop: "auto",
   },
   external: ["@elgato/streamdeck"],
   plugins: [
