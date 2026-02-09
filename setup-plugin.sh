@@ -50,8 +50,10 @@ NEW_AUTHOR=${NEW_AUTHOR:-$OLD_AUTHOR}
 read -p "Description: " NEW_DESCRIPTION
 NEW_DESCRIPTION=${NEW_DESCRIPTION:-$OLD_DESCRIPTION}
 
-# Construct new values
-NEW_UUID="com.${NEW_ORG}.${NEW_PLUGIN}"
+# Construct new values - reverse domain for UUID (like Java package naming)
+# e.g., postgresql.co.kr → kr.co.postgresql
+REVERSED_ORG=$(echo "$NEW_ORG" | tr '.' '\n' | tac | tr '\n' '.' | sed 's/\.$//')
+NEW_UUID="${REVERSED_ORG}.${NEW_PLUGIN}"
 NEW_PKG_ORG="${NEW_ORG}"
 
 echo ""
